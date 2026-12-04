@@ -15,7 +15,7 @@ public class Day03Dinner1 {
 
         for (int index = 0; index < words.length; index++) {
 
-            if (words[i].length() > 5) {
+            if (words[index].length() > 5) {
                 count++;
             }
         }
