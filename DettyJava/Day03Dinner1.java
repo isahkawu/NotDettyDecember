@@ -9,7 +9,7 @@ public class Day03Dinner1 {
         System.out.println("Enter a sentence:");
         String sentence = input.nextLine();
 
-        String[] words = sentence.split("\\s+");
+        String[] words = sentence.split(" ");
 
         int count = 0;
 
