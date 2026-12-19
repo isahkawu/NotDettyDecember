@@ -1,10 +1,9 @@
 public class TwelveDaysOfChristmass {
 
-public static void main(String [] args) {
+  
 
-int christmass = 12;
+public void DaysOfmonth(int days){
 
-for(int days = 1; days <= christmass; days++){
 
         switch (days) {
  
@@ -79,7 +78,16 @@ for(int days = 1; days <= christmass; days++){
     System.out.print("On the Twelve Day of Christmass, My True Love Sent To Me: ");
  
               break;
+              
+              
  }
+ 
+ 
+ 
+ 
+ }
+ 
+ public void christmassGift(int days){
 
       switch (days) {
       
@@ -134,12 +142,32 @@ for(int days = 1; days <= christmass; days++){
     
       break;
     
+  
       }
 System.out.println();  
   
 }
 
 
+  public static void main(String [] args){
+  
+  TwelveDaysOfChristmass songs = new TwelveDaysOfChristmass();
+  
+ int christmass = 12;
+  
+for (int days= 1; days <= christmass; days++){
+
+
+
+    songs.DaysOfmonth(days);
+    
+    songs.christmassGift(days);
+    
+    System.out.println();
+
 }
 
 }
+
+}
+
